@@ -1,0 +1,1 @@
+https://github.com/InSilicoLabs/lexica-database.wiki.git
